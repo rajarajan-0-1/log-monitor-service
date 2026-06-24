@@ -1,0 +1,18 @@
+2024-01-15 10:00:01 INFO  [main] Application starting up
+2024-01-15 10:00:02 INFO  [db] Database connection established
+2024-01-15 10:00:03 INFO  [http] Server listening on port 8080
+2024-01-15 10:01:00 INFO  [auth] User 'alice' logged in from 192.168.1.10
+2024-01-15 10:01:15 INFO  [api] GET /api/users 200 OK (12ms)
+2024-01-15 10:02:30 WARN  [cache] Cache miss rate above 40% — consider warming
+2024-01-15 10:03:00 INFO  [api] POST /api/orders 201 Created (34ms)
+2024-01-15 10:03:45 ERROR [db] Query timeout after 5000ms: SELECT * FROM events
+2024-01-15 10:04:00 INFO  [db] Retry succeeded
+2024-01-15 10:05:00 INFO  [api] GET /api/products 200 OK (8ms)
+2024-01-15 10:05:10 WARN  [auth] Failed login attempt for user 'bob'
+2024-01-15 10:05:11 WARN  [auth] Failed login attempt for user 'bob'
+2024-01-15 10:05:12 ERROR [auth] Account 'bob' locked after 3 failed attempts
+2024-01-15 10:06:00 INFO  [api] DELETE /api/sessions/8821 204 No Content (5ms)
+2024-01-15 10:07:30 INFO  [worker] Background job 'report-gen' completed in 2.3s
+2024-01-15 10:08:00 INFO [test] Hello live streaming!
+2024-01-15 10:09:00 ERROR [db] Connection lost
+2024-01-15 10:09:01 INFO [db] Reconnecting...

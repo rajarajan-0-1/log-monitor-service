@@ -1,0 +1,5 @@
+2024-01-15 09:00:00 ERROR [startup] Config file missing — using defaults
+2024-01-15 09:30:00 ERROR [db] Connection pool exhausted (max=20)
+2024-01-15 09:30:05 ERROR [db] Failed to acquire connection after 3000ms
+2024-01-15 10:03:45 ERROR [db] Query timeout after 5000ms: SELECT * FROM events
+2024-01-15 10:05:12 ERROR [auth] Account 'bob' locked after 3 failed attempts
